@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shop Giày - Mẫu cơ bản</title>
+  <link rel="stylesheet" href="nghia.css">
+  <style>
+    /* RESET NHẸ */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{font-family:Inter, system-ui, Arial, Helvetica, sans-serif;background:#f6f7fb;color:#1f2937}
+
+    /* HEADER */
+    .site-header{background:#111827;color:white;padding:18px 24px;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-weight:700;font-size:20px;letter-spacing:0.5px}
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{color:rgba(255,255,255,0.9);text-decoration:none;padding:8px;border-radius:6px}
+    nav a:hover{background:rgba(255,255,255,0.06)}
+    .cta{background:#ff7a59;padding:8px 12px;border-radius:8px;color:white;font-weight:600}
+
+    /* HERO */
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;padding:40px 24px;align-items:center}
+    .hero-left h1{font-size:34px;margin-bottom:12px}
+    .hero-left p{color:#374151;margin-bottom:18px}
+    .search{display:flex;gap:8px}
+    .search input{flex:1;padding:10px 12px;border-radius:10px;border:1px solid #e6e9ef}
+    .search button{padding:10px 14px;border-radius:10px;border:none;background:#111827;color:white}
+    .hero-right{background:white;padding:18px;border-radius:12px;box-shadow:0 8px 24px rgba(17,24,39,0.06)}
+    .product-feature{display:flex;gap:12px;align-items:center}
+    .product-feature img{width:110px;height:70px;object-fit:cover;border-radius:8px}
+
+    /* PRODUCTS GRID */
+    .container{max-width:1100px;margin:28px auto;padding:0 24px}
+    .section-title{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+    .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .card{background:white;padding:14px;border-radius:12px;box-shadow:0 6px 18px rgba(17,24,39,0.04);}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:10px}
+    .card h3{font-size:16px;margin-bottom:6px}
+    .price{font-weight:700;color:#111827}
+    .actions{display:flex;gap:8px;margin-top:10px}
+    .btn{flex:1;padding:8px;border-radius:8px;border:1px solid #e6e9ef;background:transparent}
+    .btn-primary{background:#ff7a59;color:white;border:none}
+
+    /* FOOTER */
+    footer{margin-top:36px;padding:24px;text-align:center;color:#6b7280}
+
+    /* RESPONSIVE */
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media (max-width:560px){
+      nav{display:none}
+      .hero-right{order:2}
+      .grid{grid-template-columns:1fr}
+    }
+
+    /* SMALL UTILITIES */
+    .badge{display:inline-block;background:#eef2ff;color:#3730a3;padding:5px 8px;border-radius:999px;font-size:12px}
+  </style>
+</head>
+<body>
+    <header class="site-header">
+    <div class="logo">SHOPGIAY</div>
+    <nav>
+      <a href="#">Trang chủ</a>
+      <a href="#products">Sản phẩm</a>
+      <a href="#about">Giới thiệu</a>
+      <a class="cta" href="#contact">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>Giày thể thao — phong cách & thoải mái</h1>
+        <p>Chọn từ bộ sưu tập giày nam/nữ: chạy bộ, casual, sneaker thời trang. Giao hàng toàn quốc.</p>
+        <div class="search">
+          <input type="search" placeholder="Tìm kiếm: tên, loại, size..." />
+          <button>Search</button>
+        </div>
+      </div>
+      <aside class="hero-right">
+        <div class="product-feature">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="shoe" />
+          <div>
+            <div style="font-weight:700">Sneaker City Runner</div>
+            <div style="color:#6b7280">Size: 39 - 44</div>
+            <div style="margin-top:8px;color:#111827;font-weight:700">₫1.150.000</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="products" class="container">
+      <div class="section-title">
+        <h2>Sản phẩm nổi bật</h2>
+        <div class="badge">Mới</div>
+      </div>
+
+      <div class="grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="chua anh ne bro/giay-the-thao-nike-air-max-intrlk-lite-dh0874-003-mau-den-size-37-5-640996b849aea-09032023152008.webp" alt="shoe 1" />
+          <h3>Runner Pro</h3>
+          <div class="price">₫1.350.000</div>
+          <div class="actions">
+            <button class="btn">Chi tiết</button>
+            <button class="btn btn-primary">Thêm vào giỏ</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80" alt="shoe 2" />
+          <h3>Causal Walk</h3>
+          <div class="price">₫890.000</div>
+          <div class="actions">
+            <button class="btn">Chi tiết</button>
+            <button class="btn btn-primary">Thêm vào giỏ</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800&q=80" alt="shoe 3" />
+          <h3>Street Sneak</h3>
+          <div class="price">₫1.050.000</div>
+          <div class="actions">
+            <button class="btn">Chi tiết</button>
+            <button class="btn btn-primary">Thêm vào giỏ</button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <img src="chua anh ne bro/giay-the-thao-wika-hitto-xanh-cam-1-min.jpg" alt="shoe 4" />
+          <h3>Classic Leather</h3>
+          <div class="price">₫1.600.000</div>
+          <div class="actions">
+            <button class="btn">Chi tiết</button>
+            <button class="btn btn-primary">Thêm vào giỏ</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container" style="margin-top:24px">
+      <h2>Về chúng tôi</h2>
+      <p style="color:#374151;margin-top:8px;line-height:1.6">ShopGiay là cửa hàng giày trực tuyến mẫu, phục vụ khách hàng tiện lợi mua sắm giày từ nhà. Đây là demo website cơ bản để làm bài tập/đồ án học tập.</p>
+    </section>
+
+    <section id="contact" class="container" style="margin-top:18px;margin-bottom:40px">
+      <h2>Liên hệ</h2>
+      <form style="margin-top:10px;display:grid;grid-template-columns:1fr 1fr;gap:8px;max-width:700px">
+        <input placeholder="Họ tên" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+        <input placeholder="Email" style="padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+        <input placeholder="Số điện thoại" style="grid-column:1/3;padding:10px;border-radius:8px;border:1px solid #e6e9ef" />
+        <textarea placeholder="Tin nhắn" style="grid-column:1/3;padding:10px;border-radius:8px;border:1px solid #e6e9ef" rows="4"></textarea>
+        <button type="submit" class="btn btn-primary" style="grid-column:1/3">Gửi</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 ShopGiay — Demo website cơ bản bằng HTML & CSS. Thiết kế bởi bạn.
+  </footer>
+
+  <script>
+    // (Tùy chọn) thêm tương tác nhỏ: nút mobile nav có thể được thêm nếu muốn
+    // Hiện tại trang này là tĩnh, bạn có thể cài đặt Live Server trong VS Code để chạy nhanh.
+  </script>
+</body>
+</html>
+<header class="site-header">
+    <div class="logo">SHOPGIAY</div>
+    <nav>
+      <a href="#">Trang chủ</a>
+      <a href="#products">Sản phẩm</a>
+      <a href="#about">Giới thiệu</a>
+      <a class="cta" href="#contact">Liên hệ</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>Giày thể thao — phong cách & thoải mái</h1>
+        <p>Chọn từ bộ sưu tập giày nam/nữ: chạy bộ, casual, sneaker thời trang. Giao hàng toàn quốc.</p>
+        <div class="search">
+          <input type="search" placeholder="Tìm kiếm: tên, loại, size..." />
+          <button>Search</button>
+        </div>
+      </div>
+      <aside class="hero-right">
+        <div class="product-feature">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80" alt="shoe" />
+          <div>
+            <div style="font-weight:700">Sneaker City Runner</div>
+            <div style="color:#6b7280">Size: 39 - 44</div>
+            <div style="margin-top:8px;color:#111827;font-weight:700">₫1.150.000</div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="products" class="container">
+      <div class="section-title">
+        <h2>Sản phẩm nổi bật</h2>
+        <div class="badge">Mới</div>
+      </div>
+
+      <div class="grid">
+        <!-- Card 1 -->
+        <article class="card">
+          <img src="chua anh ne bro/giay-the-thao-nike-air-max-intrlk-lite-dh0874-003-mau-den-size-37-5-640996b849aea-09032023152008.webp" alt="shoe 1" />
+          <h3>Runner Pro</h3>
+          <div class="price">₫1.350.000</div>
+          <div class="actions">
+            <button class="btn">Chi tiết</button>
+            <button class="btn btn-primary">Thêm vào giỏ</button>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80" alt="shoe 2" />
+          <h3>Causal Walk</h3>
+          <div class="price">₫890.000</div>
+          <div class="actions">
+            <button class="btn">Chi tiết</button>
+            <button class="btn btn-primary">Thêm vào giỏ</button>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=800&q=80" alt="shoe 3" />
+          <h3>Street Sneak</h3>
+          <div class="price">₫1.050.000</div>
+          <div class="actions">
+            <button class="btn">Chi tiết</button>
+            <button class="btn btn-primary">Thêm vào giỏ</button>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="card">
+          <img src="chua anh ne bro/giay-the-thao-wika-hitto-xanh-cam-1-min.jpg" alt="shoe 4" />
+          <h3>Classic Leather</h3>
+          <div class="price">₫1.600.000</div>
